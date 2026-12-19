@@ -1,0 +1,90 @@
+[
+    {
+        "id": "att_7c48d26e413f37da",
+        "user_id": "usr_421502f063ff2879",
+        "question_id": "q_tech_002",
+        "mode": "roguelike",
+        "difficulty": "medio",
+        "correct": true,
+        "practice": false,
+        "points": 15,
+        "created_at": "2026-12-19T10:44:14-03:00"
+    },
+    {
+        "id": "att_1220d0211abe6268",
+        "user_id": "usr_421502f063ff2879",
+        "question_id": "q_tech_002",
+        "mode": "roguelike",
+        "difficulty": "medio",
+        "correct": true,
+        "practice": false,
+        "points": 15,
+        "created_at": "2026-12-19T10:44:21-03:00"
+    },
+    {
+        "id": "att_72a03db1b8c9d0cd",
+        "user_id": "usr_421502f063ff2879",
+        "question_id": "q_tech_002",
+        "mode": "investigation",
+        "difficulty": "medio",
+        "correct": true,
+        "practice": false,
+        "points": 15,
+        "created_at": "2026-12-19T10:46:15-03:00"
+    },
+    {
+        "id": "att_d9ac7a73db73c442",
+        "user_id": "usr_421502f063ff2879",
+        "question_id": "q_tech_002",
+        "mode": "escape",
+        "difficulty": "medio",
+        "correct": false,
+        "practice": false,
+        "points": 0,
+        "created_at": "2026-12-19T10:46:30-03:00"
+    },
+    {
+        "id": "att_248545641c6bc8f4",
+        "user_id": "usr_421502f063ff2879",
+        "question_id": "q_tech_002",
+        "mode": "escape",
+        "difficulty": "medio",
+        "correct": true,
+        "practice": false,
+        "points": 15,
+        "created_at": "2026-12-19T10:46:35-03:00"
+    },
+    {
+        "id": "att_5ee83e5fd82ff7d7",
+        "user_id": "usr_421502f063ff2879",
+        "question_id": "q_gen_002",
+        "mode": "roguelike",
+        "difficulty": "medio",
+        "correct": true,
+        "practice": false,
+        "points": 15,
+        "created_at": "2026-12-19T10:46:46-03:00"
+    },
+    {
+        "id": "att_e971e263eb96a8c6",
+        "user_id": "usr_421502f063ff2879",
+        "question_id": "q_gen_002",
+        "mode": "investigation",
+        "difficulty": "medio",
+        "correct": true,
+        "practice": false,
+        "points": 15,
+        "created_at": "2026-12-19T10:46:51-03:00"
+    },
+    {
+        "id": "att_18154a50e9c28a5b",
+        "user_id": "usr_421502f063ff2879",
+        "question_id": "q_gen_002",
+        "mode": "escape",
+        "difficulty": "medio",
+        "correct": true,
+        "practice": false,
+        "points": 15,
+        "created_at": "2026-12-19T10:46:56-03:00"
+    }
+]

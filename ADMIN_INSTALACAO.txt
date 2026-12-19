@@ -1,0 +1,65 @@
+NEXO — PAINEL ADMINISTRATIVO
+============================
+
+URL do painel
+-------------
+https://SEU-DOMINIO/admin/login.php
+
+(Se o projeto estiver em subpasta:)
+https://SEU-DOMINIO/gameEducativo/admin/login.php
+
+
+Credenciais do administrador inicial
+------------------------------------
+Usuário: admin
+E-mail:  admin@nexo.local
+Senha:   NexoAdmin#2026Seguro!
+
+IMPORTANTE: troque essa senha assim que entrar (ou recrie o admin com
+src/create_admin.php em ambiente local e reenvie users.json).
+
+
+O que foi adicionado
+--------------------
+- Pasta admin/ com login exclusivo para role=admin
+- Dashboard com estatísticas
+- CRUD de questões (criar, editar, excluir, duplicar)
+- Status: draft, pending, approved, published, rejected
+- Filtros por área, dificuldade, modo e busca
+- Campos: título, categoria, subcategoria, perfil de exame, modos
+- Histórico de ações na questão + eventos em statistics/events.json
+- API estendida (compatível com a SPA dos jogadores)
+
+
+Instalação / atualização no InfinityFree
+----------------------------------------
+1. Faça backup de database/json/ (users, questions, attempts...).
+2. Envie os arquivos novos/alterados mantendo a estrutura:
+   - admin/  (pasta inteira)
+   - api/index.php  (substituir)
+   - database/json/users/users.json  (contém o admin — ou mescle)
+   - database/json/questions/questions.json (questões migradas com status)
+   - ADMIN_INSTALACAO.txt (opcional)
+3. Confirme permissão de escrita em database/json/.
+4. Acesse /admin/login.php e entre com as credenciais acima.
+5. Teste criar uma questão em rascunho e depois publicá-la.
+6. Confirme no site público que só questões com status "published"
+   aparecem nos jogos.
+
+
+Segurança
+---------
+- Cadastro público continua criando apenas role=player.
+- Painel admin exige role=admin no PHP (não só esconder link).
+- CSRF em todas as operações POST da API admin.
+- Rate limit de tentativas no login do admin.
+- session_regenerate_id no login.
+- Arquivos sensíveis protegidos por .htaccess.
+
+
+Compatibilidade com jogos
+-------------------------
+Os três modos continuam usando questões de múltipla escolha publicadas.
+O campo "modes" permite marcar em quais modos a questão pode aparecer.
+Questões sem conteúdo mínimo (enunciado, 2+ alternativas, resposta,
+explicação) não entram nos jogos mesmo se publicadas.

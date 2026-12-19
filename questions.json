@@ -1,0 +1,350 @@
+[
+    {
+        "id": "q_tech_001",
+        "area": "Tecnologia",
+        "category": "Programação",
+        "difficulty": "facil",
+        "prompt": "Em HTML, qual elemento representa o maior título de uma página?",
+        "options": {
+            "A": "<h1>",
+            "B": "<p>",
+            "C": "<title>",
+            "D": "<strong>"
+        },
+        "answer": "A",
+        "explanation": "O elemento h1 representa o título de maior nível do conteúdo. title define o título exibido na aba do navegador.",
+        "source": "Documentação MDN — HTML headings",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Em HTML, qual elemento representa o maior título de uma pági…",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_tech_002",
+        "area": "Tecnologia",
+        "category": "Segurança",
+        "difficulty": "medio",
+        "prompt": "Qual prática protege melhor senhas armazenadas em um sistema?",
+        "options": {
+            "A": "Salvar em texto puro",
+            "B": "Criptografar com uma chave fixa no código",
+            "C": "Usar hash de senha com salt, como password_hash",
+            "D": "Salvar em arquivo público"
+        },
+        "answer": "C",
+        "explanation": "Funções próprias para senha aplicam algoritmos de hash adaptativos e salt, dificultando a recuperação das senhas originais.",
+        "source": "PHP Manual — password_hash",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Qual prática protege melhor senhas armazenadas em um sistema…",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_tech_003",
+        "area": "Tecnologia",
+        "category": "Dados",
+        "difficulty": "dificil",
+        "prompt": "Uma aplicação recebe atualizações simultâneas em um arquivo JSON. Qual estratégia reduz o risco de duas gravações sobrescreverem alterações uma da outra?",
+        "options": {
+            "A": "Remover validação",
+            "B": "Usar bloqueio exclusivo durante leitura-modificação-escrita e gravação atômica",
+            "C": "Guardar tudo no navegador",
+            "D": "Aumentar o tamanho do arquivo"
+        },
+        "answer": "B",
+        "explanation": "O bloqueio exclusivo serializa operações concorrentes; a substituição atômica evita que leitores encontrem um arquivo parcialmente gravado.",
+        "source": "Documentação PHP — flock e filesystem",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Uma aplicação recebe atualizações simultâneas em um arquivo …",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_gen_001",
+        "area": "Conhecimentos gerais",
+        "category": "Ciências",
+        "difficulty": "facil",
+        "prompt": "Qual é a principal estrela do nosso sistema planetário?",
+        "options": {
+            "A": "Sirius",
+            "B": "Sol",
+            "C": "Alpha Centauri",
+            "D": "Vega"
+        },
+        "answer": "B",
+        "explanation": "O Sol é a estrela no centro do Sistema Solar e fornece a maior parte da energia que chega à Terra.",
+        "source": "NASA — Solar System Exploration",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Qual é a principal estrela do nosso sistema planetário?",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_gen_002",
+        "area": "Conhecimentos gerais",
+        "category": "Geografia",
+        "difficulty": "medio",
+        "prompt": "A linha do Equador divide a Terra em quais hemisférios?",
+        "options": {
+            "A": "Oriental e ocidental",
+            "B": "Norte e sul",
+            "C": "Leste e oeste",
+            "D": "Polar e tropical"
+        },
+        "answer": "B",
+        "explanation": "A linha do Equador é a referência de latitude 0° e separa os hemisférios Norte e Sul.",
+        "source": "IBGE — Atlas geográfico",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "A linha do Equador divide a Terra em quais hemisférios?",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_gen_003",
+        "area": "Conhecimentos gerais",
+        "category": "História",
+        "difficulty": "dificil",
+        "prompt": "A análise de fontes históricas exige contextualização. Por que um diário pessoal não deve ser tratado automaticamente como relato neutro?",
+        "options": {
+            "A": "Porque fontes pessoais são sempre falsas",
+            "B": "Porque todo documento antigo é inválido",
+            "C": "Porque expressa a perspectiva, os interesses e os limites de quem escreveu",
+            "D": "Porque só imagens servem como fontes"
+        },
+        "answer": "C",
+        "explanation": "Fontes históricas são produzidas em contextos específicos. Autoria, finalidade, público e circunstâncias ajudam a interpretar seus limites e contribuições.",
+        "source": "Princípios de metodologia da História",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "A análise de fontes históricas exige contextualização. Por q…",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_math_001",
+        "area": "Matemática",
+        "category": "Aritmética",
+        "difficulty": "facil",
+        "prompt": "Quanto é 15% de 200?",
+        "options": {
+            "A": "15",
+            "B": "20",
+            "C": "30",
+            "D": "35"
+        },
+        "answer": "C",
+        "explanation": "15% corresponde a 0,15. Então 0,15 × 200 = 30.",
+        "source": "Conteúdo didático — porcentagem",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Quanto é 15% de 200?",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_math_002",
+        "area": "Matemática",
+        "category": "Funções",
+        "difficulty": "medio",
+        "prompt": "Uma corrida custa R$ 6 de tarifa fixa mais R$ 2 por quilômetro. Qual expressão representa o custo C para k quilômetros?",
+        "options": {
+            "A": "C = 6k + 2",
+            "B": "C = 2k + 6",
+            "C": "C = 8k",
+            "D": "C = 6 - 2k"
+        },
+        "answer": "B",
+        "explanation": "A tarifa fixa é 6 e a parte variável é 2 vezes a quantidade de quilômetros: C = 2k + 6.",
+        "source": "Conteúdo didático — função afim",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Uma corrida custa R$ 6 de tarifa fixa mais R$ 2 por quilômet…",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_math_003",
+        "area": "Matemática",
+        "category": "Estatística",
+        "difficulty": "dificil",
+        "prompt": "Uma turma teve notas 4, 6, 6, 8 e 11. Se a maior nota for retirada, o que acontece com a média?",
+        "options": {
+            "A": "Aumenta",
+            "B": "Diminui",
+            "C": "Permanece igual",
+            "D": "Não é possível calcular"
+        },
+        "answer": "B",
+        "explanation": "A média original é 7. Retirando 11, a nova média é 6. Portanto, diminui. Valores extremos podem influenciar a média.",
+        "source": "Conteúdo didático — estatística descritiva",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Uma turma teve notas 4, 6, 6, 8 e 11. Se a maior nota for re…",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_health_001",
+        "area": "Saúde e bem-estar",
+        "category": "Sono",
+        "difficulty": "facil",
+        "prompt": "Qual hábito costuma favorecer uma rotina de sono mais regular?",
+        "options": {
+            "A": "Variar muito o horário de dormir",
+            "B": "Manter horários consistentes",
+            "C": "Usar telas brilhantes até adormecer",
+            "D": "Consumir cafeína perto da hora de dormir"
+        },
+        "answer": "B",
+        "explanation": "Manter horários regulares ajuda a organizar o ritmo circadiano. Necessidades de sono variam com idade e características individuais.",
+        "source": "Orientações gerais de higiene do sono",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Qual hábito costuma favorecer uma rotina de sono mais regula…",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_health_002",
+        "area": "Saúde e bem-estar",
+        "category": "Alimentação",
+        "difficulty": "medio",
+        "prompt": "Por que uma alimentação variada é importante?",
+        "options": {
+            "A": "Porque um único alimento fornece tudo de que todos precisam",
+            "B": "Porque amplia a diversidade de nutrientes consumidos",
+            "C": "Porque elimina a necessidade de água",
+            "D": "Porque substitui acompanhamento profissional quando necessário"
+        },
+        "answer": "B",
+        "explanation": "Diferentes alimentos oferecem combinações distintas de nutrientes. Variedade e equilíbrio ajudam a compor uma alimentação adequada.",
+        "source": "Guia Alimentar para a População Brasileira — Ministério da Saúde",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Por que uma alimentação variada é importante?",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    },
+    {
+        "id": "q_health_003",
+        "area": "Saúde e bem-estar",
+        "category": "Atividade física",
+        "difficulty": "dificil",
+        "prompt": "Uma campanha de saúde compara dois grupos e observa associação entre atividade física e bem-estar. Qual conclusão é mais cuidadosa?",
+        "options": {
+            "A": "A associação prova, sozinha, causalidade",
+            "B": "Não existe qualquer relação possível",
+            "C": "A associação é um indício, mas o desenho do estudo e fatores de confusão precisam ser avaliados",
+            "D": "A amostra pode ser ignorada"
+        },
+        "answer": "C",
+        "explanation": "Associação estatística não prova causalidade por si só. É necessário avaliar método, amostra, temporalidade e possíveis fatores de confusão.",
+        "source": "Noções de epidemiologia e interpretação de estudos",
+        "published": true,
+        "status": "published",
+        "modes": [
+            "roguelike",
+            "investigation",
+            "escape-room"
+        ],
+        "title": "Uma campanha de saúde compara dois grupos e observa associaç…",
+        "exam_profile": "conhecimento_avancado",
+        "subcategory": "",
+        "created_at": "2026-12-19T12:00:00-03:00",
+        "updated_at": "2026-12-19T12:00:00-03:00",
+        "author": "system"
+    }
+]
